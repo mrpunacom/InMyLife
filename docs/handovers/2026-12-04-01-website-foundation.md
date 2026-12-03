@@ -40,3 +40,9 @@
 - The Linux VM shell can't delete files or push to GitHub; ask for delete permission once per session, and clear stray `.git/*.lock` files after commits.
 - Question ids in `content/book.json` (e.g. `2.5`) are the keys for saved answers. Never renumber them once real answers exist.
 - Print ids ("2.5") and the doc's blank-number rows: new questions got ids by position, so inserting a question mid-chapter would shift later ids. Add new questions at the end of a chapter's list, or give them explicit stable ids, before real answers exist.
+
+
+## Addendum (same day)
+- Voice recording + transcription added: migration `20261204020000_media_storage.sql`, function `supabase/functions/transcribe`, component `web/components/Recorder.tsx`. OpenAI key set as a Supabase secret and verified against OpenAI with a test clip. Storage policies tested in a rolled-back transaction.
+- Gotcha: never run `npm run build` in `web/` while `npm run dev` is in use; stale `.next` breaks dev (fix: stop dev, `rm -rf .next`).
+- Still untested end to end: real browser recording and the magic-link round trip.
