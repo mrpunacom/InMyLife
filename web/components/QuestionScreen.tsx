@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { typeLabel, type Question } from '@/lib/book';
 import { supabase } from '@/lib/supabase';
 import { useBook } from '@/lib/useBook';
+import { Recorder } from './Recorder';
 
 type Ref = { n: number; id: string } | undefined;
 const href = (r: Ref, fallback: string) => (r ? `/book/${r.n}/${r.id}` : fallback);
@@ -60,6 +61,7 @@ export function QuestionScreen(p: { chapterNo: number; chapterTitle: string; que
       <div className="eyebrow" style={{ color: 'var(--grey)' }}>{typeLabel[p.question.type] ?? p.question.type}</div>
       <h1 className="qtext">{p.question.text}</h1>
       <textarea value={text} onChange={(e) => setText(e.target.value)} placeholder="Write here, in your own words…" aria-label="Your answer" disabled={passed} />
+      {bookId && <Recorder bookId={bookId} questionId={p.question.id} onUseText={(t) => setText((cur) => (cur ? cur.trimEnd() + '\n\n' : '') + t)} />}
       <p className="muted">{saved ? (bookId ? 'Saved to your book' : 'Saved on this device') : 'Saving…'}</p>
       <label className="muted"><input type="checkbox" checked={passed} onChange={(e) => setPassed(e.target.checked)} /> Pass on this one</label>
       <div className="nav">
