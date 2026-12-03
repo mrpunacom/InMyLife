@@ -6,6 +6,7 @@ E = html.escape
 INK='#2A2320'; TERRA='#A8482A'; GREY='#6B5F55'; LINE='#BFB3A2'; TINT='#F1E7D8'
 LH=8.5  # line pitch mm
 ART='../content/art'
+DOMAIN=BOOK.get('domain','inmylife.nz')
 ch={c['n']:{'title':c['title'],'q':[[q['ref'],q['type'],q['text'],q.get('lines',0)] for q in c['questions']]} for c in BOOK['chapters']}
 subtitle={c['n']:c['subtitle'] for c in BOOK['chapters']}
 short_title={c['n']:c['shortTitle'] for c in BOOK['chapters']}
@@ -32,7 +33,7 @@ def rings(n, size=44):
 
 import segno,io
 def qr(path=""):
-    q=segno.make("https://inmylife.nz"+path,error="m",micro=False)
+    q=segno.make("https://"+DOMAIN+path,error="m",micro=False)
     b=io.BytesIO(); q.save(b,kind="svg",scale=1,border=2,dark="#2A2320",light="#FFFFFF",xmldecl=False,svgns=True,nl=False)
     return b.getvalue().decode().replace('width="29" height="29"','viewBox="0 0 29 29" preserveAspectRatio="xMidYMid meet" shape-rendering="crispEdges" style="width:100%;height:100%"',1) if False else __import__("re").sub(r'width="(\d+)" height="(\d+)"',lambda m:f'viewBox="0 0 {m.group(1)} {m.group(2)}" shape-rendering="crispEdges" style="width:100%;height:100%"',b.getvalue().decode(),count=1)
 INS='<span class="ins"><span class="gw">great-</span><svg class="car" viewBox="0 0 12 10"><polyline points="1.5,9 6,1.5 10.5,9" fill="none" stroke="#A8482A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>'
@@ -47,7 +48,7 @@ def opener(n, quote_html):
 {art(n)}
 <div class="oh"><div class="chn">Chapter {n}</div><h1{' class="t10"' if n==10 else ''}>{TT(n)}</h1><div class="rule"></div><p class="sub">{E(subtitle[n])}</p></div>
 <div class="oq">{quote_html}</div>
-<div class="qrrow"><div class="qr">{qr("/"+str(n))}</div><div class="qrt"><div class="qh">Tell this chapter aloud</div><div class="qp">Online recording opens in 2027. Scan to find your page.</div><div class="qa">inmylife.nz/{n}</div></div></div>
+<div class="qrrow"><div class="qr">{qr("/"+str(n))}</div><div class="qrt"><div class="qh">Tell this chapter aloud</div><div class="qp">Online recording opens in 2027. Scan to find your page.</div><div class="qa">{DOMAIN}/{n}</div></div></div>
 </div>'''
 
 def quote_html(n):
@@ -74,7 +75,7 @@ steps=["Write in pen, in your own handwriting. There are no wrong answers.",
 "When the book is full, it may be scanned so a safe copy can be kept for the family."]
 add(f'''<div class="how"><h2>How this book works</h2><div class="rule"></div>
 <ol>{''.join(f"<li>{E(s)}</li>" for s in steps)}</ol>
-<div class="qrrow big"><div class="qr">{qr()}</div><div class="qrt"><div class="qh">Tell your stories aloud</div><div class="qp">A private page for your voice, opening in 2027. Until then, write your stories here.</div><div class="qa">inmylife.nz</div></div></div></div>''','how',head=False)
+<div class="qrrow big"><div class="qr">{qr()}</div><div class="qrt"><div class="qh">Tell your stories aloud</div><div class="qp">A private page for your voice, opening in 2027. Until then, write your stories here.</div><div class="qa">{DOMAIN}</div></div></div></div>''','how',head=False)
 # ---- page 4: about me + family tree
 svgtree = """<line x1="166" x2="419" y1="238" y2="238" stroke="#A8482A" stroke-width="3.4"/><text x="292.5" y="276" text-anchor="middle" font-size="28" fill="#4A3F36" stroke="#FFFBF3" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-family="Source Serif 4">My mother</text><line x1="486" x2="736" y1="238" y2="238" stroke="#A8482A" stroke-width="3.4"/><text x="611.0" y="276" text-anchor="middle" font-size="28" fill="#4A3F36" stroke="#FFFBF3" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-family="Source Serif 4">My father</text><line x1="796" x2="1050" y1="237" y2="237" stroke="#A8482A" stroke-width="3.4"/><text x="923.0" y="275" text-anchor="middle" font-size="28" fill="#4A3F36" stroke="#FFFBF3" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-family="Source Serif 4">Husband’s mother</text><line x1="1112" x2="1363" y1="237" y2="237" stroke="#A8482A" stroke-width="3.4"/><text x="1237.5" y="275" text-anchor="middle" font-size="28" fill="#4A3F36" stroke="#FFFBF3" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-family="Source Serif 4">Husband’s father</text><line x1="345" x2="606" y1="420" y2="420" stroke="#A8482A" stroke-width="3.4"/><text x="475.5" y="458" text-anchor="middle" font-size="28" fill="#4A3F36" stroke="#FFFBF3" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-family="Source Serif 4">Me</text><line x1="927" x2="1188" y1="420" y2="420" stroke="#A8482A" stroke-width="3.4"/><text x="1057.5" y="458" text-anchor="middle" font-size="28" fill="#4A3F36" stroke="#FFFBF3" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-family="Source Serif 4">Husband</text><line x1="663" x2="857" y1="531" y2="531" stroke="#A8482A" stroke-width="3.4"/><text x="760.0" y="569" text-anchor="middle" font-size="28" fill="#4A3F36" stroke="#FFFBF3" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-family="Source Serif 4">We married</text><line x1="663" x2="856" y1="633" y2="633" stroke="#A8482A" stroke-width="3.4"/><text x="759.5" y="671" text-anchor="middle" font-size="28" fill="#4A3F36" stroke="#FFFBF3" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-family="Source Serif 4">Where we met</text><line x1="144" x2="362" y1="767" y2="767" stroke="#A8482A" stroke-width="3.4"/><text x="253.0" y="805" text-anchor="middle" font-size="28" fill="#4A3F36" stroke="#FFFBF3" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-family="Source Serif 4">Child</text><line x1="393" x2="627" y1="767" y2="767" stroke="#A8482A" stroke-width="3.4"/><text x="510.0" y="805" text-anchor="middle" font-size="28" fill="#4A3F36" stroke="#FFFBF3" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-family="Source Serif 4">Child</text><line x1="646" x2="883" y1="767" y2="767" stroke="#A8482A" stroke-width="3.4"/><text x="764.5" y="805" text-anchor="middle" font-size="28" fill="#4A3F36" stroke="#FFFBF3" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-family="Source Serif 4">Child</text><line x1="905" x2="1138" y1="766" y2="766" stroke="#A8482A" stroke-width="3.4"/><text x="1021.5" y="804" text-anchor="middle" font-size="28" fill="#4A3F36" stroke="#FFFBF3" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-family="Source Serif 4">Child</text><line x1="1172" x2="1406" y1="766" y2="766" stroke="#A8482A" stroke-width="3.4"/><text x="1289.0" y="804" text-anchor="middle" font-size="28" fill="#4A3F36" stroke="#FFFBF3" stroke-width="5" stroke-linejoin="round" paint-order="stroke" font-family="Source Serif 4">Child</text>"""
 add(f'''<div class="about"><h2>About me</h2><div class="rule"></div>
