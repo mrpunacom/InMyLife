@@ -8,3 +8,6 @@ print/book_cmyk.pdf
 web/content/
 web/public/art/
 .DS_Store
+
+# Local Netlify folder
+.netlify
