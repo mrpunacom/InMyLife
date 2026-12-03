@@ -49,7 +49,7 @@ create table public.profile_fields (
 
 -- Read-only family link, created only when the owner chooses to share.
 create table public.shares (
-  token      text primary key default encode(gen_random_bytes(18),'hex'),
+  token      text primary key default replace(gen_random_uuid()::text || gen_random_uuid()::text, '-', ''),
   book_id    uuid not null references public.books(id) on delete cascade,
   created_at timestamptz not null default now(),
   revoked_at timestamptz
