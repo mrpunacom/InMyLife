@@ -8,3 +8,4 @@
 - **D6:** Private by default, no AI training on stories, one-click export. Read-only family link only when the owner shares it.
 - **D7:** The printed book is the Christmas 2026 gift. Online opens 2027; only a holding page is needed for Christmas.
 - **D8:** Print generator auto-fits answer lines to keep exactly 64 pages (Vistaprint maximum) and reports reductions. The website has no page limit.
+- **D9 (2026-12-04):** Handwriting-to-font is built in-repo (`handwriting/`), not with OpenAI or a font service: printable 2-sheet template, scan reader, font builder (TTF/WOFF2 with alternates). Tested on a simulated scan only; needs a real sheet.

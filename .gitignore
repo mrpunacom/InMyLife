@@ -11,3 +11,7 @@ web/public/art/
 
 # Local Netlify folder
 .netlify
+handwriting/glyphs/
+handwriting/out/
+handwriting/__pycache__/
+*.pyc
