@@ -1,0 +1,829 @@
+{
+ "title": "In My Life",
+ "tagline": "The stories I want you to know",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Beginnings",
+   "shortTitle": "Beginnings",
+   "subtitle": "Where you came from, and who came before you.",
+   "openerQuote": {
+    "text": "A baby is an angel whose wings decrease as his legs increase.",
+    "source": "Mark Twain"
+   },
+   "questions": [
+    {
+     "id": "1.1",
+     "ref": "1.1",
+     "type": "Fun",
+     "text": "Where were you born, and what do you about that day?",
+     "lines": 4
+    },
+    {
+     "id": "1.2",
+     "ref": "1.2",
+     "type": "Fun",
+     "text": "What is the earliest thing you can remember, however small or silly?",
+     "lines": 4
+    },
+    {
+     "id": "1.3",
+     "ref": "1.3",
+     "type": "Fun",
+     "text": "Is there a story behind your name?",
+     "lines": 4
+    },
+    {
+     "id": "1.4",
+     "ref": "1.4",
+     "type": "Fun",
+     "text": "Did you have a nickname? Who gave it to you?",
+     "lines": 4
+    },
+    {
+     "id": "1.5",
+     "ref": "1.5",
+     "type": "People",
+     "text": "What was the address of the first house you were born into?",
+     "lines": 4
+    },
+    {
+     "id": "1.6",
+     "ref": "",
+     "type": "People",
+     "text": "What is the earliest memory you have?",
+     "lines": 5
+    },
+    {
+     "id": "1.7",
+     "ref": "1.6",
+     "type": "People",
+     "text": "Tell me about your parents: how they met?",
+     "lines": 5
+    },
+    {
+     "id": "1.8",
+     "ref": "1.7",
+     "type": "People",
+     "text": "What do you remember about your grandparents, and what did you call them?",
+     "lines": 7
+    },
+    {
+     "id": "1.9",
+     "ref": "1.8",
+     "type": "People",
+     "text": "Who is the oldest relative you remember, and what stories did they tell?",
+     "lines": 7
+    },
+    {
+     "id": "1.10",
+     "ref": "1.11",
+     "type": "Deep",
+     "text": "Where did your family come from before you, and how did they end up where you were born?",
+     "lines": 21
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Childhood",
+   "shortTitle": "Childhood",
+   "subtitle": "Play, home, school, and the people who filled those days.",
+   "openerQuote": {
+    "text": "One of the luckiest things that can happen to you in life is, I think, to have a happy childhood.",
+    "source": "Agatha Christie"
+   },
+   "mementoHint": "a school photo, a drawing, or a sketch of a favourite toy",
+   "questions": [
+    {
+     "id": "2.1",
+     "ref": "2.1",
+     "type": "Fun",
+     "text": "What did you love doing as a child?",
+     "lines": 5
+    },
+    {
+     "id": "2.2",
+     "ref": "2.2",
+     "type": "Fun",
+     "text": "What was your favourite food growing up, and who used to make it?",
+     "lines": 5
+    },
+    {
+     "id": "2.3",
+     "ref": "2.3",
+     "type": "Fun",
+     "text": "What was your most treasured toy or possession?",
+     "lines": 5
+    },
+    {
+     "id": "2.4",
+     "ref": "2.4",
+     "type": "Fun",
+     "text": "What was school like for you?",
+     "lines": 5
+    },
+    {
+     "id": "2.5",
+     "ref": "",
+     "type": "Fun",
+     "text": "What were you afraid of?",
+     "lines": 5
+    },
+    {
+     "id": "2.6",
+     "ref": "2.5",
+     "type": "People",
+     "text": "Tell me about your brothers and sisters",
+     "lines": 11
+    },
+    {
+     "id": "2.7",
+     "ref": "",
+     "type": "People",
+     "text": "Was there a teacher who changed your life?",
+     "lines": 2
+    },
+    {
+     "id": "2.8",
+     "ref": "2.6",
+     "type": "People",
+     "text": "Who was your first best friend, where did you meet?",
+     "lines": 5
+    },
+    {
+     "id": "2.9",
+     "ref": "2.8",
+     "type": "People",
+     "text": "Which relative did you love visiting, and what happened when you got there?",
+     "lines": 7
+    },
+    {
+     "id": "2.10",
+     "ref": "2.10",
+     "type": "Deep",
+     "text": "What did you want to be when you grew up?",
+     "lines": 11
+    },
+    {
+     "id": "2.11",
+     "ref": "2.11",
+     "type": "Deep",
+     "text": "Was anything hard about your childhood, and what helped you through it?",
+     "lines": 21
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Teenage years",
+   "shortTitle": "Teenage years",
+   "subtitle": "Music, friends, a little rebelling, and growing up faster than anyone expected.",
+   "openerQuote": {
+    "text": "That’s the great thing about being a teenager. You think you’re a genius.",
+    "source": "Daveed Diggs"
+   },
+   "mementoHint": "a ticket stub, a favourite song title, or a photo of the group",
+   "questions": [
+    {
+     "id": "3.1",
+     "ref": "3.1",
+     "type": "Fun",
+     "text": "What music, dances and fashions did you love, and which ones make you cringe now?",
+     "lines": 5
+    },
+    {
+     "id": "3.2",
+     "ref": "3.2",
+     "type": "Fun",
+     "text": "What was your worst haircut or fashion disaster?",
+     "lines": 5
+    },
+    {
+     "id": "3.3",
+     "ref": "3.3",
+     "type": "Fun",
+     "text": "What was your first job or first pay packet, and what did you spend it on?",
+     "lines": 5
+    },
+    {
+     "id": "3.4",
+     "ref": "3.4",
+     "type": "Fun",
+     "text": "Which rules did you break, and how did you get away with it?",
+     "lines": 5
+    },
+    {
+     "id": "3.5",
+     "ref": "3.5",
+     "type": "People",
+     "text": "Who was your hero or role model then?",
+     "lines": 4
+    },
+    {
+     "id": "3.6",
+     "ref": "3.6",
+     "type": "People",
+     "text": "Who did you spend your time with? Is there a friend from then you would still call?",
+     "lines": 5
+    },
+    {
+     "id": "3.7",
+     "ref": "3.7",
+     "type": "People",
+     "text": "What was the most important friendship of your teenage years?",
+     "lines": 5
+    },
+    {
+     "id": "3.8",
+     "ref": "3.8",
+     "type": "People",
+     "text": "Who was your first crush, and what happened?",
+     "lines": 5
+    },
+    {
+     "id": "3.9",
+     "ref": "3.9",
+     "type": "Deep",
+     "text": "What did you believe in and dream of at sixteen?",
+     "lines": 21
+    },
+    {
+     "id": "3.10",
+     "ref": "3.11",
+     "type": "Deep",
+     "text": "Which event in the wider world stuck with you from when you were a teenager?",
+     "lines": 11
+    },
+    {
+     "id": "3.11",
+     "ref": "3.12",
+     "type": "Deep",
+     "text": "What one piece of advice would you give your teenage self?",
+     "lines": 11
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Before the children",
+   "shortTitle": "Before the children",
+   "subtitle": "Independence, work and adventure, before family life began.",
+   "openerQuote": {
+    "text": "Afoot and light-hearted I take to the open road.",
+    "source": "Whitman, Song of the Open Road"
+   },
+   "closingQuote": {
+    "text": "Love isn’t something you find. Love is something that finds you.",
+    "source": "Loretta Young"
+   },
+   "questions": [
+    {
+     "id": "4.1",
+     "ref": "4.1",
+     "type": "Fun",
+     "text": "Describe your first apartment when you left home: where it was, what it cost, what was in it.",
+     "lines": 4
+    },
+    {
+     "id": "4.2",
+     "ref": "4.2",
+     "type": "Fun",
+     "text": "What was your first car, or your favourite way of getting around?",
+     "lines": 2
+    },
+    {
+     "id": "4.3",
+     "ref": "4.3",
+     "type": "Fun",
+     "text": "What was the best trip or adventure you had before life got busy?",
+     "lines": 5
+    },
+    {
+     "id": "4.4",
+     "ref": "4.4",
+     "type": "Fun",
+     "text": "What did a typical Saturday night look like?",
+     "lines": 5
+    },
+    {
+     "id": "4.5",
+     "ref": "4.5",
+     "type": "People",
+     "text": "What did you worry about most?",
+     "lines": 5
+    },
+    {
+     "id": "4.6",
+     "ref": "4.6",
+     "type": "People",
+     "text": "What was your favourite recipe to cook?",
+     "lines": 7
+    },
+    {
+     "id": "4.7",
+     "ref": "4.7",
+     "type": "People",
+     "text": "What is a memory from this time that you return to often?",
+     "lines": 7
+    },
+    {
+     "id": "4.8",
+     "ref": "",
+     "type": "People",
+     "text": "What did the freedom of leaving home feel like?",
+     "lines": 7
+    },
+    {
+     "id": "4.9",
+     "ref": "4.10",
+     "type": "Deep",
+     "text": "What turning point or big decision shaped the path you took?",
+     "lines": 21
+    },
+    {
+     "id": "4.10",
+     "ref": "4.11",
+     "type": "Deep",
+     "text": "What risk did you take, and how did it turn out?",
+     "lines": 21
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Love and partnership",
+   "shortTitle": "Love and partnership",
+   "subtitle": "Meeting, committing, and building a life together.",
+   "mementoHint": "a wedding photo or an early photo of the two of you",
+   "questions": [
+    {
+     "id": "5.1",
+     "ref": "5.1",
+     "type": "Fun",
+     "text": "How did you meet your husband? Where were you, and what do you remember saying?",
+     "lines": 5
+    },
+    {
+     "id": "5.2",
+     "ref": "5.2",
+     "type": "Fun",
+     "text": "What was your first date like, and how did it go?",
+     "lines": 5
+    },
+    {
+     "id": "5.3",
+     "ref": "5.3",
+     "type": "Fun",
+     "text": "What was your favourite memory of falling in love?",
+     "lines": 4
+    },
+    {
+     "id": "5.4",
+     "ref": "5.4",
+     "type": "Fun",
+     "text": "What is your favourite memory from your wedding day, and what went wrong?",
+     "lines": 5
+    },
+    {
+     "id": "5.5",
+     "ref": "5.5",
+     "type": "People",
+     "text": "What was your husband like when you first knew them: how they looked, laughed and dressed?",
+     "lines": 7
+    },
+    {
+     "id": "5.6",
+     "ref": "5.6",
+     "type": "People",
+     "text": "What do you remember about meeting your husband's parents for the first time?",
+     "lines": 7
+    },
+    {
+     "id": "5.7",
+     "ref": "5.7",
+     "type": "People",
+     "text": "Tell me about your husband's family: brothers, sisters, aunts, uncles, any characters?.",
+     "lines": 7
+    },
+    {
+     "id": "5.8",
+     "ref": "5.9",
+     "type": "Deep",
+     "text": "When did you know this was the person?",
+     "lines": 11
+    },
+    {
+     "id": "5.9",
+     "ref": "5.10",
+     "type": "Deep",
+     "text": "What has love taught you over the years?",
+     "lines": 11
+    },
+    {
+     "id": "5.10",
+     "ref": "5.12",
+     "type": "Deep",
+     "text": "What do you most admire about your husband, and what have you not said often enough?",
+     "lines": 21
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Becoming a parent",
+   "shortTitle": "Becoming a parent",
+   "subtitle": "The arrival of children, and what family life became.",
+   "openerQuote": {
+    "text": "Parenthood remains the greatest single preserve of the amateur.",
+    "source": "Alvin Toffler"
+   },
+   "questions": [
+    {
+     "id": "6.1",
+     "ref": "6.1",
+     "type": "Fun",
+     "text": "How did you find out you were becoming a parent, and who did you tell first?",
+     "lines": 5
+    },
+    {
+     "id": "6.2",
+     "ref": "6.2",
+     "type": "Fun",
+     "text": "How did you choose your children's names, and which names nearly won?",
+     "lines": 5
+    },
+    {
+     "id": "6.3",
+     "ref": "6.3",
+     "type": "Fun",
+     "text": "What is the funniest thing one of your children ever did or said?",
+     "lines": 5
+    },
+    {
+     "id": "6.4",
+     "ref": "6.4",
+     "type": "Fun",
+     "text": "Which family traditions did you start: birthdays, holidays, Sunday meals?",
+     "lines": 5
+    },
+    {
+     "id": "6.5",
+     "ref": "6.5",
+     "type": "People",
+     "text": "Per-child page: the day each child was born (where, when, who was there, what you felt), what they were like as a baby and as a child, and what you see in them now.",
+     "lines": 0
+    },
+    {
+     "id": "6.6",
+     "ref": "",
+     "type": "People",
+     "text": "What does family mean to you?",
+     "lines": 5
+    },
+    {
+     "id": "6.7",
+     "ref": "6.6",
+     "type": "People",
+     "text": "How did your own parents react when you became a parent?",
+     "lines": 7
+    },
+    {
+     "id": "6.8",
+     "ref": "6.7",
+     "type": "People",
+     "text": "Who helped you most while the children were small?",
+     "lines": 7
+    },
+    {
+     "id": "6.9",
+     "ref": "6.9",
+     "type": "Deep",
+     "text": "What did you most want to give your children, and what did you want to do differently from your own parents?",
+     "lines": 21
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Family stories",
+   "shortTitle": "Family stories",
+   "subtitle": "The sayings, recipes and characters that make a family.",
+   "openerQuote": {
+    "text": "It is not the honor that you take with you, but the heritage you leave behind.",
+    "source": "Branch Rickey"
+   },
+   "openerPrompt": "A family saying you grew up with:",
+   "closingQuote": {
+    "text": "Trees are the earth’s endless effort to speak to the listening heaven.",
+    "source": "Rabindranath Tagore"
+   },
+   "questions": [
+    {
+     "id": "7.1",
+     "ref": "7.1",
+     "type": "Fun",
+     "text": "Which family sayings or phrases do you use all the time, and where did they come from?",
+     "lines": 5
+    },
+    {
+     "id": "7.2",
+     "ref": "7.2",
+     "type": "Fun",
+     "text": "Which recipe do people always ask you for, and what is the secret?",
+     "lines": 5
+    },
+    {
+     "id": "7.3",
+     "ref": "7.3",
+     "type": "Fun",
+     "text": "What is the best family gathering you remember?",
+     "lines": 5
+    },
+    {
+     "id": "7.4",
+     "ref": "7.4",
+     "type": "Fun",
+     "text": "What is the funniest family story that always gets retold?",
+     "lines": 5
+    },
+    {
+     "id": "7.5",
+     "ref": "7.5",
+     "type": "People",
+     "text": "Which aunts, uncles or cousins stand out, and why?",
+     "lines": 7
+    },
+    {
+     "id": "7.6",
+     "ref": "7.6",
+     "type": "People",
+     "text": "Who is the family character or black sheep, and what is the story that can be told?",
+     "lines": 7
+    },
+    {
+     "id": "7.7",
+     "ref": "7.7",
+     "type": "People",
+     "text": "Who in the family do you most want your descendants to know about?",
+     "lines": 7
+    },
+    {
+     "id": "7.8",
+     "ref": "7.8",
+     "type": "People",
+     "text": "What do you know about relatives who died before the younger generations could meet them?",
+     "lines": 7
+    },
+    {
+     "id": "7.9",
+     "ref": "7.10",
+     "type": "Deep",
+     "text": "Which heirloom or object matters most, and what is its story?",
+     "lines": 21
+    },
+    {
+     "id": "7.10",
+     "ref": "7.12",
+     "type": "Deep",
+     "text": "Is there a story or secret you are ready to share at last?",
+     "lines": 21
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Work, hobbies and pride",
+   "shortTitle": "Work, hobbies and pride",
+   "subtitle": "How you spent your days, what you made, and what you are proud of.",
+   "questions": [
+    {
+     "id": "8.1",
+     "ref": "8.1",
+     "type": "Fun",
+     "text": "What was the worst job you ever had?",
+     "lines": 4
+    },
+    {
+     "id": "8.2",
+     "ref": "8.2",
+     "type": "Fun",
+     "text": "Which hobbies or passions have kept you busy over the years?",
+     "lines": 4
+    },
+    {
+     "id": "8.3",
+     "ref": "8.3",
+     "type": "Fun",
+     "text": "What is your favourite book, film or TV show of all time?",
+     "lines": 4
+    },
+    {
+     "id": "8.4",
+     "ref": "8.4",
+     "type": "Fun",
+     "text": "What are you surprisingly good at?",
+     "lines": 5
+    },
+    {
+     "id": "8.5",
+     "ref": "8.5",
+     "type": "People",
+     "text": "Who taught you the most about your work or craft?",
+     "lines": 5
+    },
+    {
+     "id": "8.6",
+     "ref": "8.6",
+     "type": "People",
+     "text": "Which workmates became real friends?",
+     "lines": 5
+    },
+    {
+     "id": "8.7",
+     "ref": "8.7",
+     "type": "People",
+     "text": "Who did you help along the way, and who helped you?",
+     "lines": 5
+    },
+    {
+     "id": "8.8",
+     "ref": "8.8",
+     "type": "People",
+     "text": "Was there a teacher or mentor who changed your path?",
+     "lines": 5
+    },
+    {
+     "id": "8.9",
+     "ref": "8.9",
+     "type": "Deep",
+     "text": "What is the happiest moment of your life?",
+     "lines": 11
+    },
+    {
+     "id": "8.10",
+     "ref": "8.10",
+     "type": "Deep",
+     "text": "Was there a dream you did not follow, and do you mind?",
+     "lines": 11
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Lessons and advice",
+   "shortTitle": "Lessons and advice",
+   "subtitle": "What a long life has taught you.",
+   "openerQuote": {
+    "text": "Experience keeps a dear school, but fools will learn in no other.",
+    "source": "Franklin, Poor Richard’s Almanack"
+   },
+   "closingQuote": {
+    "text": "Grandchildren are the dots that connect the lines from generation to generation.",
+    "source": "Lois Wyse"
+   },
+   "questions": [
+    {
+     "id": "9.1",
+     "ref": "9.1",
+     "type": "Fun",
+     "text": "What is the best advice you ever received, and who gave it?",
+     "lines": 5
+    },
+    {
+     "id": "9.2",
+     "ref": "9.2",
+     "type": "Fun",
+     "text": "What is the most useful thing you know that nobody taught you at school?",
+     "lines": 5
+    },
+    {
+     "id": "9.3",
+     "ref": "9.3",
+     "type": "Fun",
+     "text": "Which small pleasures make a day a good one?",
+     "lines": 5
+    },
+    {
+     "id": "9.4",
+     "ref": "9.4",
+     "type": "Fun",
+     "text": "If you had a completely free day, how would you spend it?",
+     "lines": 5
+    },
+    {
+     "id": "9.5",
+     "ref": "9.5",
+     "type": "People",
+     "text": "Who has been your greatest teacher in life?",
+     "lines": 7
+    },
+    {
+     "id": "9.6",
+     "ref": "9.6",
+     "type": "People",
+     "text": "Who do you wish you had spent more time with?",
+     "lines": 7
+    },
+    {
+     "id": "9.7",
+     "ref": "9.7",
+     "type": "People",
+     "text": "Who would you thank, if you could thank anyone?",
+     "lines": 7
+    },
+    {
+     "id": "9.8",
+     "ref": "",
+     "type": "People",
+     "text": "What has brought you the most peace?",
+     "lines": 5
+    },
+    {
+     "id": "9.9",
+     "ref": "",
+     "type": "People",
+     "text": "What is the kindest thing anyone has ever done for you?",
+     "lines": 5
+    },
+    {
+     "id": "9.10",
+     "ref": "9.10",
+     "type": "Deep",
+     "text": "What would you do differently if you could live it again, and what would you keep exactly the same?",
+     "lines": 11
+    },
+    {
+     "id": "9.11",
+     "ref": "9.11",
+     "type": "Deep",
+     "text": "What have you learned about happiness, and about getting through bad times?",
+     "lines": 21
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "To my grandchild",
+   "shortTitle": "To my grandchild",
+   "subtitle": "A letter to the little one who is on the way.",
+   "titleInsert": "great-",
+   "questions": [
+    {
+     "id": "10.1",
+     "ref": "10.1",
+     "type": "Letter",
+     "text": "Dear little one, this is who I am: describe yourself, including what makes you laugh."
+    },
+    {
+     "id": "10.2",
+     "ref": "10.2",
+     "type": "Letter",
+     "text": "The world I was born into, and the world you are arriving in: what is the biggest difference?"
+    },
+    {
+     "id": "10.3",
+     "ref": "10.3",
+     "type": "Letter",
+     "text": "What I hope for you."
+    },
+    {
+     "id": "10.4",
+     "ref": "10.4",
+     "type": "Letter",
+     "text": "What I want you to know about your family."
+    },
+    {
+     "id": "10.5",
+     "ref": "10.5",
+     "type": "Letter",
+     "text": "A story I want you to be told."
+    },
+    {
+     "id": "10.6",
+     "ref": "10.6",
+     "type": "Letter",
+     "text": "My advice, for when you are older."
+    },
+    {
+     "id": "10.7",
+     "ref": "10.7",
+     "type": "Letter",
+     "text": "A message for a day when you need it."
+    },
+    {
+     "id": "10.8",
+     "ref": "10.8",
+     "type": "Letter",
+     "text": "How I will remember the day I heard you were coming."
+    },
+    {
+     "id": "10.9",
+     "ref": "10.9",
+     "type": "Message",
+     "text": "To be read at their Wedding"
+    }
+   ]
+  }
+ ]
+}

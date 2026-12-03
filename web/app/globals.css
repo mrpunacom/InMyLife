@@ -1,0 +1,25 @@
+:root{--ink:#2A2320;--terra:#A8482A;--grey:#6B5F55;--line:#BFB3A2;--tint:#F1E7D8;--paper:#FFFBF3}
+*{box-sizing:border-box}
+html{font-size:20px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body),Georgia,serif;line-height:1.5}
+a{color:var(--terra)}
+.wrap{max-width:44rem;margin:0 auto;padding:2rem 1.25rem 5rem}
+h1,h2,h3{font-family:var(--font-title),serif;font-weight:700;line-height:1.1;margin:0}
+h1{font-size:2.6rem}
+.eyebrow{font-family:var(--font-title),serif;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);font-size:.7rem}
+.sub{font-style:italic;color:var(--grey)}
+.rule{width:3rem;height:3px;background:var(--terra);margin:1.2rem 0}
+.hand{font-family:var(--font-hand),cursive;color:var(--terra)}
+.btn{display:inline-block;background:var(--terra);color:#fff;border:0;border-radius:.4rem;padding:.7rem 1.3rem;font:inherit;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--terra);border:1px solid var(--terra)}
+.quote{font-family:var(--font-title),serif;font-style:italic;font-size:1.25rem;margin:2rem 0 0}
+.chlist{list-style:none;padding:0;margin:2rem 0;display:grid;gap:.8rem}
+.chlist a{display:block;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:.5rem;text-decoration:none;color:inherit;background:#fff}
+.chlist a:hover{border-color:var(--terra)}
+.chlist small{display:block;color:var(--grey)}
+textarea{width:100%;min-height:16rem;font:inherit;font-size:1.1rem;line-height:1.9rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:.5rem;background:#fff;background-image:repeating-linear-gradient(transparent,transparent 1.85rem,var(--line) 1.85rem,var(--line) 1.9rem);background-attachment:local;resize:vertical}
+.qtext{font-family:var(--font-title),serif;font-size:1.7rem;line-height:1.25;margin:.6rem 0 1.4rem}
+.nav{display:flex;justify-content:space-between;gap:1rem;margin-top:1.5rem;align-items:center}
+.bar{height:6px;background:var(--tint);border-radius:3px;overflow:hidden;margin:.6rem 0 1.4rem}
+.bar i{display:block;height:100%;background:var(--terra)}
+.muted{color:var(--grey);font-size:.8rem}

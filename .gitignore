@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env*
+!.env.example
+print/book.html
+print/book_rgb.pdf
+print/book_cmyk.pdf
+web/content/
+web/public/art/
+.DS_Store
