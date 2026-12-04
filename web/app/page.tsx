@@ -16,7 +16,6 @@ export default function Home() {
           <div className="eyebrow">A life story, in your own words</div>
           <h1 className="wide">{book.title}</h1>
           <p className="sub wide">{book.tagline}</p>
-          <div className="rule" />
           <p>Write it, say it aloud, add your photos. Skip anything you would rather not answer, and start anywhere.</p>
           <p><Link className="btn" href="/signin">Open my book</Link></p>
           <p className="muted">Your gift code is printed inside the front cover of your book.</p>

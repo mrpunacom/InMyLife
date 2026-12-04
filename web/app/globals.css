@@ -10,15 +10,14 @@ a{color:var(--accent)}
 .card>:first-child{margin-top:0}
 .card+.card{margin-top:1rem}
 .art{display:block;width:min(100%,19rem);height:auto;margin:.4rem auto .6rem;mix-blend-mode:multiply}
-h1,h2,h3{font-family:var(--font-title),serif;font-weight:700;line-height:1.1;margin:0}
+h1,h2,h3{font-family:var(--font-title),serif;font-weight:400;line-height:1.15;margin:0}
 h1{font-size:clamp(2rem,11vw,2.6rem)}
-.eyebrow{font-family:var(--font-title),serif;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-size:.7rem}
-.sub{font-style:italic;color:var(--grey)}
-.rule{width:3rem;height:3px;background:var(--accent);margin:1.2rem 0}
-.hand{font-family:var(--font-hand),cursive;color:var(--accent)}
+.eyebrow{font-weight:700;color:var(--accent);font-size:.82rem}
+.sub{color:var(--grey)}
+.hand{font-family:var(--font-hand),cursive;font-weight:400;color:var(--accent)}
 .btn{display:inline-block;background:var(--accent);color:#fff;border:0;border-radius:.4rem;padding:.7rem 1.3rem;font:inherit;cursor:pointer;text-decoration:none}
 .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
-.quote{font-family:var(--font-title),serif;font-style:italic;font-size:1.25rem;margin:2rem 0 0}
+.quote{font-style:italic;font-size:1.25rem;margin:2rem 0 0}
 .chlist{list-style:none;padding:0;margin:2rem 0;display:grid;gap:.8rem}
 .chlist a{display:block;padding:1rem 1.2rem;border-left:6px solid var(--accent);border-radius:.6rem;text-decoration:none;color:inherit;background:var(--cream);box-shadow:0 4px 16px rgba(110,61,44,.12)}
 .chlist a:hover{box-shadow:0 6px 22px rgba(110,61,44,.26)}
@@ -39,7 +38,7 @@ textarea{width:100%;min-height:16rem;font:inherit;font-size:1.1rem;line-height:1
 .side.back{background-color:#ca6959;background-image:linear-gradient(#ca6959 calc(100% - 140.4vw),rgba(202,105,89,0) calc(100% - 140.4vw + 6rem)),url(/art/back-web.jpg);background-size:100% 100%,100% auto;background-position:center top,center bottom;justify-content:flex-start;padding:1.5rem 1rem}
 .phonehead{text-align:center;padding:7svh 1rem 0}
 .phonehead h1{font-size:12vw}
-.phonehead .tag{font-style:italic;margin:.6rem 0 1rem}
+.phonehead .tag{margin:.6rem 0 1rem}
 .panel{background:rgba(255,251,243,.92);border-radius:.8rem;padding:1.6rem 1.5rem;max-width:26rem;box-shadow:0 12px 40px rgba(42,35,32,.25)}
 .panel p{margin:.7rem 0}
 .panel h1{font-size:3rem;margin-top:.6rem}

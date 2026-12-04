@@ -16,7 +16,6 @@ export default async function ChapterPage({ params }: { params: Promise<{ n: str
         <div className="eyebrow"><Link href="/book" style={{ textDecoration: 'none' }}>All chapters</Link> · Chapter {c.n}</div>
         <img className="art" src={`/art/ch${c.n}.jpg`} alt="" />
         <h1 style={{ marginTop: c.titleInsert ? '1.6rem' : '.6rem' }}><ChapterTitle c={c} /></h1>
-        <div className="rule" />
         <p className="sub">{c.subtitle}</p>
         {c.openerQuote && <p className="quote">“{c.openerQuote.text}”<br /><span className="muted">{c.openerQuote.source}</span></p>}
         <div style={{ marginTop: '2rem' }}>

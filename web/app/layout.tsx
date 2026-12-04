@@ -1,16 +1,16 @@
 import type { Metadata } from 'next';
-import { Libre_Caslon_Text, Source_Serif_4, Caveat } from 'next/font/google';
+import { Young_Serif, Literata, Gochi_Hand } from 'next/font/google';
 import './globals.css';
 
-const caslon = Libre_Caslon_Text({ subsets: ['latin'], weight: ['400', '700'], style: ['normal', 'italic'], variable: '--font-title' });
-const serif = Source_Serif_4({ subsets: ['latin'], variable: '--font-body' });
-const hand = Caveat({ subsets: ['latin'], weight: '600', variable: '--font-hand' });
+const title = Young_Serif({ subsets: ['latin'], weight: '400', variable: '--font-title' });
+const body = Literata({ subsets: ['latin'], style: ['normal', 'italic'], variable: '--font-body' });
+const hand = Gochi_Hand({ subsets: ['latin'], weight: '400', variable: '--font-hand' });
 
 export const metadata: Metadata = { title: 'In My Life', description: 'The stories I want you to know.' };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-NZ" className={`${caslon.variable} ${serif.variable} ${hand.variable}`}>
+    <html lang="en-NZ" className={`${title.variable} ${body.variable} ${hand.variable}`}>
       <body>{children}</body>
     </html>
   );

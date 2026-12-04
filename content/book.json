@@ -16,7 +16,7 @@
      "id": "1.1",
      "ref": "1.1",
      "type": "Fun",
-     "text": "Where were you born, and what do you about that day?",
+     "text": "Where were you born, and what do you know about that day?",
      "lines": 4
     },
     {
@@ -51,7 +51,7 @@
      "id": "1.6",
      "ref": "",
      "type": "People",
-     "text": "What is the earliest memory you have?",
+     "text": "What did your first home look, sound and smell like?",
      "lines": 5
     },
     {
@@ -134,7 +134,7 @@
      "id": "2.6",
      "ref": "2.5",
      "type": "People",
-     "text": "Tell me about your brothers and sisters",
+     "text": "Tell me about your brothers and sisters.",
      "lines": 11
     },
     {
@@ -389,7 +389,7 @@
      "id": "5.5",
      "ref": "5.5",
      "type": "People",
-     "text": "What was your husband like when you first knew them: how they looked, laughed and dressed?",
+     "text": "What was your husband like when you first knew him: how they looked, laughed and dressed?",
      "lines": 7
     },
     {
@@ -403,7 +403,7 @@
      "id": "5.7",
      "ref": "5.7",
      "type": "People",
-     "text": "Tell me about your husband's family: brothers, sisters, aunts, uncles, any characters?.",
+     "text": "Tell me about your husband's family: brothers, sisters, aunts, uncles, any characters?",
      "lines": 7
     },
     {
@@ -821,7 +821,7 @@
      "id": "10.9",
      "ref": "10.9",
      "type": "Message",
-     "text": "To be read at their Wedding"
+     "text": "To be read at their wedding."
     }
    ]
   }

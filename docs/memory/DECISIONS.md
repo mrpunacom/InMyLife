@@ -16,3 +16,4 @@
 - **D14:** Sign-in email is sent through Resend from `hello@mrpuna.com` (Supabase custom SMTP).
 - **D15:** Sign-in email design: cover art as a soft watermark, one "Open my book" button, same design for first-time and returning sign-in.
 - **D16:** Site colour (website only): sunset peach backgrounds from the cover art with cream writing cards, plus an accent colour per chapter and the chapter illustration at the top of chapter pages; keep text contrast high.
+- **D17 (2026-12-04):** Fonts for web and print are option A "Picture book": Young Serif (titles), Literata (text), Gochi Hand (handwritten insert). Sentence-case labels, no short rule under titles, upright subtitles. Reference: `docs/STYLE_GUIDE.md` and the "In My Life" design system artifact (https://claude.ai/artifact/RsiekpaacHejjd9W3qj882).
