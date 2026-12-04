@@ -1,6 +1,6 @@
 # In My Life
 
-A handwritten life-story prompt book (print) and the website where the whole book is completed online (inmylife.nz).
+A handwritten life-story prompt book (print) and the website where the whole book is completed online (inmylife.mrpuna.com).
 
 ## Layout
 - `content/`: **single source of truth.** `book.json` (chapters, questions, quotes, line counts for print) and `art/` (chapter illustrations, covers, family tree).

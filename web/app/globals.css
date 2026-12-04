@@ -23,3 +23,24 @@ textarea{width:100%;min-height:16rem;font:inherit;font-size:1.1rem;line-height:1
 .bar{height:6px;background:var(--tint);border-radius:3px;overflow:hidden;margin:.6rem 0 1.4rem}
 .bar i{display:block;height:100%;background:var(--terra)}
 .muted{color:var(--grey);font-size:.8rem}
+
+/* Landing page: the book covers are the background. */
+.land{display:flex;flex-direction:column}
+.side{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;background-repeat:no-repeat;background-position:center bottom;background-size:100% auto}
+.side.front{background-color:#f7b496;background-image:linear-gradient(#f7b496 calc(100% - 140.4vw),rgba(247,180,150,0) calc(100% - 140.4vw + 6rem)),url(/art/cover-web.jpg);background-size:100% 100%,100% auto;background-position:center top,center bottom}
+.side.back{background-color:#ca6959;background-image:linear-gradient(#ca6959 calc(100% - 140.4vw),rgba(202,105,89,0) calc(100% - 140.4vw + 6rem)),url(/art/back-web.jpg);background-size:100% 100%,100% auto;background-position:center top,center bottom;justify-content:flex-start;padding:1.5rem 1rem}
+.phonehead{text-align:center;padding:7svh 1rem 0}
+.phonehead h1{font-size:12vw}
+.phonehead .tag{font-style:italic;margin:.6rem 0 1rem}
+.panel{background:rgba(255,251,243,.92);border-radius:.8rem;padding:1.6rem 1.5rem;max-width:26rem;box-shadow:0 12px 40px rgba(42,35,32,.25)}
+.panel p{margin:.7rem 0}
+.panel h1{font-size:3rem;margin-top:.6rem}
+.wide{display:none}
+@media (min-aspect-ratio:1/1){
+  .land{flex-direction:row-reverse;height:100vh;min-height:40rem}
+  .side{flex:1;min-height:0;background-size:cover;background-position:center 75%}
+  .side.front{background-image:url(/art/cover-web.jpg);background-size:cover;background-position:center 75%}
+  .side.back{justify-content:center;background-image:url(/art/back-web.jpg);background-size:cover;background-position:center 75%}
+  .phonehead{display:none}
+  .wide{display:block}
+}

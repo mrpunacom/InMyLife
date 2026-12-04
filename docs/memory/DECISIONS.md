@@ -11,3 +11,8 @@
 - **D9 (2026-12-04):** Handwriting-to-font is built in-repo (`handwriting/`), not with OpenAI or a font service: printable 2-sheet template, scan reader, font builder (TTF/WOFF2 with alternates). Tested on a simulated scan only; needs a real sheet.
 - **D10 (2026-12-04):** Site address is `inmylife.mrpuna.com` (Netlify). QR codes and printed address will be changed to match before any books are printed.
 - **D11:** Voice transcription uses OpenAI (option A): audio goes to OpenAI via a Supabase Edge Function; mention in privacy wording.
+- **D12 (2026-12-04):** The printed address stays `inmylife.mrpuna.com`: no new domain before Christmas and no URL shortener. Chapter openers carry a QR code only; the address is printed once inside the front cover; the back cover has a QR only.
+- **D13:** Printed wording is "Scan to write or record this chapter online." Supersedes the "opens in 2027" wording (and that part of D7: the site is already live).
+- **D14:** Sign-in email is sent through Resend from `hello@mrpuna.com` (Supabase custom SMTP).
+- **D15:** Sign-in email design: cover art as a soft watermark, one "Open my book" button, same design for first-time and returning sign-in.
+- **D16:** Site colour (website only): sunset peach backgrounds from the cover art with cream writing cards, plus an accent colour per chapter and the chapter illustration at the top of chapter pages; keep text contrast high.
