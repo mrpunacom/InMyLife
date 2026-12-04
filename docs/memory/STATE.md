@@ -1,13 +1,13 @@
 # Current state (rewrite each session)
 
-_Last updated: 2026-12-04 (later)_
+_Last updated: 2026-12-04 (end of session 2)_
 
-**Print book:** 64pp A4, built by `print/gen.py` from `content/book.json`. Chapters 1 to 10, quotes final, Chapter 10 = "To my grandchild" with angled "great-". Plan: Vistaprint sample order of 1, then 10 to 12 copies. Hardcover from scans later.
+**Print book:** 64pp A4, built by `print/gen.py` from `content/book.json`. All 10 chapters, final quotes, Chapter 10 = "To my grandchild" with angled "great-". Web address/QR codes come from `domain` in `content/book.json` (still `inmylife.nz`, to change before printing). Printed "opens in 2027" wording is out of date. Plan: Vistaprint sample of 1, then 10 to 12 copies; hardcover from scans later.
 
-**Website (`web/`):** Next.js 15, static pages. Works: landing, chapters, question screens, email sign-in, gift-code redeem, answers saved to Supabase. Voice answers: browser recording to private Storage bucket `media`, Edge Function `transcribe` (OpenAI whisper-1, key stored as a Supabase secret, never in git) writes the transcript to `media.transcript`. Not built: photos, About me / tree forms, export, share link, deploy.
+**Website:** live at https://inmylife.mrpuna.com (Netlify site `inmylife-app`). Works: landing, chapters, one question per screen, email magic-link sign-in, gift-code redeem, answers saved to Supabase, voice recording with transcription. Untested end to end on the live site. Not built: photos, About me / family tree forms, book export, share link.
 
-**Supabase:** project `htvfsvhzhpaaokblsnif` (own project, separate from JiGR). Migrations in `supabase/migrations/`. One gift code exists for the first copy.
+**Supabase:** project `htvfsvhzhpaaokblsnif` (separate from JiGR). Tables: gift_codes, books, answers, media, profile_fields, shares (RLS on); function `redeem_gift_code`; bucket `media`; Edge Function `transcribe` (OpenAI whisper-1, key as secret).
 
-**Repo:** `/Users/mrpuna/ClaudeProjects/InMyLife`, remote `github.com/mrpunacom/InMyLife`. Local commits exist; not pushed yet.
+**Handwriting font:** `handwriting/` pipeline built, tested on simulated scan only; needs a real filled template sheet.
 
-**Domain:** inmylife.nz not yet wired.
+**Repo:** `/Users/mrpuna/ClaudeProjects/InMyLife`, remote `github.com/mrpunacom/InMyLife`; Steve pushes (VM cannot).

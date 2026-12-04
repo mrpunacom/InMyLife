@@ -1,5 +1,6 @@
 # Updates (newest first, one line each)
 
+- 2026-12-04 (end): Site live at inmylife.mrpuna.com with valid cert; handover 02 written; open: live test, push, print domain/wording, handwriting sheet.
 - 2026-12-04: `handwriting/` pipeline added (template, extract, build font); netlify site `inmylife-app` deployed (domain inmylife.mrpuna.com attached, DNS CNAME pending); print domain is `domain` in content/book.json.
 - 2026-12-04: Voice recording + transcription built and deployed (storage policies, `transcribe` function, OPENAI_API_KEY secret). Browser round trip being tested by Steve.
 - 2026-12-04: Print book rebuilt (new quotes, ch10 title insert); repo scaffolded; Supabase schema, email sign-in, gift-code redeem and answer saving built; handover system created.
