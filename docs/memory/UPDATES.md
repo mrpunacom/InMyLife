@@ -1,5 +1,6 @@
 # Updates (newest first, one line each)
 
+- 2026-12-04 (MB4 end): voice/photo prompt when signed out, photo upload, device answers carried into book, upload limits, two answer-loss fixes; deployed; handover 04.
 - 2026-12-04 (MB4): answer box text now sits on the ruled lines (`web/app/globals.css` textarea top padding); deployed.
 - 2026-12-04 (MB4): new fonts (D17) applied to web and print locally, print PDF rebuilt, style guide written; question wording fixed (1.1, 1.6 replaced, 2.6, 5.5, 5.7, 10.9); deployed.
 - 2026-12-04 (MB4): website colours (D16) built, approved by Steve and deployed; phone heading size reduced.
