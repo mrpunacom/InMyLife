@@ -51,3 +51,10 @@ textarea{width:100%;min-height:16rem;font:inherit;font-size:1.1rem;line-height:1
   .phonehead{display:none}
   .wide{display:block}
 }
+.file{position:absolute;width:1px;height:1px;opacity:0}
+label:focus-within>.file+span{outline:2px solid var(--ink);outline-offset:2px}
+.photo{margin-top:1.2rem}
+.photo img{display:block;max-width:100%;max-height:22rem;margin:0 auto;border-radius:.5rem;border:1px solid var(--line)}
+.photo .field{margin:.6rem 0 .5rem}
+.link{background:none;border:0;padding:.3rem 0;font:inherit;color:var(--accent);text-decoration:underline;cursor:pointer}
+.link+.link{margin-left:1.2rem}

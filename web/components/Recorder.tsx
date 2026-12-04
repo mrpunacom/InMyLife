@@ -38,7 +38,8 @@ export function Recorder({ bookId, questionId, onUseText }: { bookId: string; qu
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       const mime = pickMime();
-      const rec = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
+      // A modest bitrate keeps long stories under the 25 MB upload limit.
+      const rec = new MediaRecorder(stream, { audioBitsPerSecond: 64000, ...(mime ? { mimeType: mime } : {}) });
       chunks.current = [];
       rec.ondataavailable = (e) => e.data.size && chunks.current.push(e.data);
       rec.onstop = () => { stream.getTracks().forEach((t) => t.stop()); save(rec.mimeType || mime || 'audio/webm'); };
@@ -63,6 +64,7 @@ export function Recorder({ bookId, questionId, onUseText }: { bookId: string; qu
     const ext = mime.includes('mp4') ? 'm4a' : 'webm';
     const path = `${bookId}/${questionId}/${crypto.randomUUID()}.${ext}`;
     const blob = new Blob(chunks.current, { type: mime });
+    if (blob.size > 25 * 1024 * 1024) { setMsg('Sorry, that recording is too long to save. Please record it in shorter parts.'); setState('idle'); return; }
     const up = await sb.storage.from('media').upload(path, blob, { contentType: mime });
     if (up.error) { setMsg('Sorry, the recording could not be saved. Please try again.'); setState('idle'); return; }
     const { data: row, error } = await sb.from('media').insert({ book_id: bookId, question_id: questionId, kind: 'audio', path }).select('id').single();
