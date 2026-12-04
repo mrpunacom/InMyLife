@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { typeLabel, type Question } from '@/lib/book';
 import { supabase } from '@/lib/supabase';
+import { chapterTheme } from '@/lib/theme';
 import { useBook } from '@/lib/useBook';
 import { Recorder } from './Recorder';
 
@@ -55,18 +56,20 @@ export function QuestionScreen(p: { chapterNo: number; chapterTitle: string; que
 
 
   return (
-    <main className="wrap">
-      <div className="eyebrow"><Link href={`/book/${p.chapterNo}`} style={{ textDecoration: 'none' }}>Chapter {p.chapterNo} · {p.chapterTitle}</Link></div>
-      <div className="bar"><i style={{ width: `${((p.index + 1) / p.total) * 100}%` }} /></div>
-      <div className="eyebrow" style={{ color: 'var(--grey)' }}>{typeLabel[p.question.type] ?? p.question.type}</div>
-      <h1 className="qtext">{p.question.text}</h1>
-      <textarea value={text} onChange={(e) => setText(e.target.value)} placeholder="Write here, in your own words…" aria-label="Your answer" disabled={passed} />
-      {bookId && <Recorder bookId={bookId} questionId={p.question.id} onUseText={(t) => setText((cur) => (cur ? cur.trimEnd() + '\n\n' : '') + t)} />}
-      <p className="muted">{saved ? (bookId ? 'Saved to your book' : 'Saved on this device') : 'Saving…'}</p>
-      <label className="muted"><input type="checkbox" checked={passed} onChange={(e) => setPassed(e.target.checked)} /> Pass on this one</label>
-      <div className="nav">
-        <Link className="btn ghost" href={href(p.prev, `/book/${p.chapterNo}`)}>Back</Link>
-        <Link className="btn" href={href(p.next, '/book')}>{p.next ? 'Next' : 'Finish'}</Link>
+    <main className="wrap" style={chapterTheme(p.chapterNo)}>
+      <div className="card top">
+        <div className="eyebrow"><Link href={`/book/${p.chapterNo}`} style={{ textDecoration: 'none' }}>Chapter {p.chapterNo} · {p.chapterTitle}</Link></div>
+        <div className="bar"><i style={{ width: `${((p.index + 1) / p.total) * 100}%` }} /></div>
+        <div className="eyebrow" style={{ color: 'var(--grey)' }}>{typeLabel[p.question.type] ?? p.question.type}</div>
+        <h1 className="qtext">{p.question.text}</h1>
+        <textarea value={text} onChange={(e) => setText(e.target.value)} placeholder="Write here, in your own words…" aria-label="Your answer" disabled={passed} />
+        {bookId && <Recorder bookId={bookId} questionId={p.question.id} onUseText={(t) => setText((cur) => (cur ? cur.trimEnd() + '\n\n' : '') + t)} />}
+        <p className="muted">{saved ? (bookId ? 'Saved to your book' : 'Saved on this device') : 'Saving…'}</p>
+        <label className="muted"><input type="checkbox" checked={passed} onChange={(e) => setPassed(e.target.checked)} /> Pass on this one</label>
+        <div className="nav">
+          <Link className="btn ghost" href={href(p.prev, `/book/${p.chapterNo}`)}>Back</Link>
+          <Link className="btn" href={href(p.next, '/book')}>{p.next ? 'Next' : 'Finish'}</Link>
+        </div>
       </div>
     </main>
   );

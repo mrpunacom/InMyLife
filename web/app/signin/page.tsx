@@ -19,19 +19,20 @@ export default function SignIn() {
 
   return (
     <main className="wrap">
-      <div className="eyebrow"><Link href="/" style={{ textDecoration: 'none' }}>In My Life</Link></div>
-      <h1 style={{ margin: '.8rem 0' }}>Open your book</h1>
-      {sent ? (
-        <p>We have emailed you a link. Open it on this device and you will be taken straight to your book. There is no password to remember.</p>
-      ) : (
-        <form onSubmit={go}>
-          <label className="muted" htmlFor="email">Your email address</label>
-          <input id="email" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email"
-            style={{ display: 'block', width: '100%', margin: '.4rem 0 1rem', padding: '.7rem', font: 'inherit', border: '1px solid var(--line)', borderRadius: '.4rem' }} />
-          <button className="btn" type="submit">Email me a link</button>
-          {err && <p style={{ color: 'var(--terra)' }}>{err}</p>}
-        </form>
-      )}
+      <div className="card">
+        <div className="eyebrow"><Link href="/" style={{ textDecoration: 'none' }}>In My Life</Link></div>
+        <h1 style={{ margin: '.8rem 0' }}>Open your book</h1>
+        {sent ? (
+          <p>We have emailed you a link. Open it on this device and you will be taken straight to your book. There is no password to remember.</p>
+        ) : (
+          <form onSubmit={go}>
+            <label className="muted" htmlFor="email">Your email address</label>
+            <input id="email" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" className="field" />
+            <button className="btn" type="submit">Email me a link</button>
+            {err && <p style={{ color: 'var(--terra)' }}>{err}</p>}
+          </form>
+        )}
+      </div>
     </main>
   );
 }

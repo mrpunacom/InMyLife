@@ -77,7 +77,7 @@ export function Recorder({ bookId, questionId, onUseText }: { bookId: string; qu
 
   const mmss = `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`;
   return (
-    <section style={{ margin: '1.6rem 0', padding: '1rem 1.2rem', background: 'var(--tint)', borderRadius: '.6rem' }}>
+    <section className="voice">
       <div className="eyebrow" style={{ color: 'var(--grey)' }}>Or say it aloud</div>
       <p className="muted" style={{ margin: '.3rem 0 .8rem' }}>Your recording stays private to your book. We also write down what you say, so you can keep or edit it.</p>
       {state === 'recording' ? (

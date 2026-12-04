@@ -1,5 +1,6 @@
 # Updates (newest first, one line each)
 
+- 2026-12-04 (MB4): website colours (D16) built, approved by Steve and deployed; phone heading size reduced.
 - 2026-12-04 (MB2): sign-in email live via Resend with new design; cover-art landing page; QR redirects; print rebuilt for inmylife.mrpuna.com; handover 03.
 - 2026-12-04 (end): Site live at inmylife.mrpuna.com with valid cert; handover 02 written; open: live test, push, print domain/wording, handwriting sheet.
 - 2026-12-04: `handwriting/` pipeline added (template, extract, build font); netlify site `inmylife-app` deployed (domain inmylife.mrpuna.com attached, DNS CNAME pending); print domain is `domain` in content/book.json.

@@ -1,28 +1,36 @@
-:root{--ink:#2A2320;--terra:#A8482A;--grey:#6B5F55;--line:#BFB3A2;--tint:#F1E7D8;--paper:#FFFBF3}
+:root{--ink:#2A2320;--terra:#A8482A;--grey:#6B5F55;--line:#BFB3A2;--tint:#F1E7D8;--paper:#FFFBF3;--cream:#FFF8EC;--field:#FFFDF8;--peach:#F7B496;--accent:#9C4122}
 *{box-sizing:border-box}
 html{font-size:20px}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body),Georgia,serif;line-height:1.5}
-a{color:var(--terra)}
-.wrap{max-width:44rem;margin:0 auto;padding:2rem 1.25rem 5rem}
+html{background:#FBDFC8}
+body{margin:0;min-height:100vh;background:linear-gradient(180deg,var(--peach) 0,#F9CBAE 16rem,#FBDFC8 36rem);color:var(--ink);font-family:var(--font-body),Georgia,serif;line-height:1.5}
+a{color:var(--accent)}
+.wrap{max-width:44rem;margin:0 auto;padding:1.25rem 1rem 4rem}
+.card{background:var(--cream);border-radius:.9rem;padding:1.5rem 1.35rem;box-shadow:0 8px 28px rgba(110,61,44,.16)}
+.card.top{border-top:6px solid var(--accent)}
+.card>:first-child{margin-top:0}
+.card+.card{margin-top:1rem}
+.art{display:block;width:min(100%,19rem);height:auto;margin:.4rem auto .6rem;mix-blend-mode:multiply}
 h1,h2,h3{font-family:var(--font-title),serif;font-weight:700;line-height:1.1;margin:0}
-h1{font-size:2.6rem}
-.eyebrow{font-family:var(--font-title),serif;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);font-size:.7rem}
+h1{font-size:clamp(2rem,11vw,2.6rem)}
+.eyebrow{font-family:var(--font-title),serif;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-size:.7rem}
 .sub{font-style:italic;color:var(--grey)}
-.rule{width:3rem;height:3px;background:var(--terra);margin:1.2rem 0}
-.hand{font-family:var(--font-hand),cursive;color:var(--terra)}
-.btn{display:inline-block;background:var(--terra);color:#fff;border:0;border-radius:.4rem;padding:.7rem 1.3rem;font:inherit;cursor:pointer;text-decoration:none}
-.btn.ghost{background:transparent;color:var(--terra);border:1px solid var(--terra)}
+.rule{width:3rem;height:3px;background:var(--accent);margin:1.2rem 0}
+.hand{font-family:var(--font-hand),cursive;color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;border-radius:.4rem;padding:.7rem 1.3rem;font:inherit;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
 .quote{font-family:var(--font-title),serif;font-style:italic;font-size:1.25rem;margin:2rem 0 0}
 .chlist{list-style:none;padding:0;margin:2rem 0;display:grid;gap:.8rem}
-.chlist a{display:block;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:.5rem;text-decoration:none;color:inherit;background:#fff}
-.chlist a:hover{border-color:var(--terra)}
+.chlist a{display:block;padding:1rem 1.2rem;border-left:6px solid var(--accent);border-radius:.6rem;text-decoration:none;color:inherit;background:var(--cream);box-shadow:0 4px 16px rgba(110,61,44,.12)}
+.chlist a:hover{box-shadow:0 6px 22px rgba(110,61,44,.26)}
 .chlist small{display:block;color:var(--grey)}
-textarea{width:100%;min-height:16rem;font:inherit;font-size:1.1rem;line-height:1.9rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:.5rem;background:#fff;background-image:repeating-linear-gradient(transparent,transparent 1.85rem,var(--line) 1.85rem,var(--line) 1.9rem);background-attachment:local;resize:vertical}
+textarea{width:100%;min-height:16rem;font:inherit;font-size:1.1rem;line-height:1.9rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:.5rem;background:var(--field);background-image:repeating-linear-gradient(transparent,transparent 1.85rem,var(--line) 1.85rem,var(--line) 1.9rem);background-attachment:local;resize:vertical}
 .qtext{font-family:var(--font-title),serif;font-size:1.7rem;line-height:1.25;margin:.6rem 0 1.4rem}
 .nav{display:flex;justify-content:space-between;gap:1rem;margin-top:1.5rem;align-items:center}
-.bar{height:6px;background:var(--tint);border-radius:3px;overflow:hidden;margin:.6rem 0 1.4rem}
-.bar i{display:block;height:100%;background:var(--terra)}
+.bar{height:6px;background:color-mix(in srgb,var(--accent) 18%,var(--cream));border-radius:3px;overflow:hidden;margin:.6rem 0 1.4rem}
+.bar i{display:block;height:100%;background:var(--accent)}
 .muted{color:var(--grey);font-size:.8rem}
+.field{display:block;width:100%;margin:.4rem 0 1rem;padding:.7rem;font:inherit;background:var(--field);border:1px solid var(--line);border-radius:.4rem}
+.voice{margin:1.6rem 0;padding:1rem 1.2rem;background:color-mix(in srgb,var(--accent) 8%,var(--cream));border-radius:.6rem}
 
 /* Landing page: the book covers are the background. */
 .land{display:flex;flex-direction:column}
