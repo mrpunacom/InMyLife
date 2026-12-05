@@ -61,7 +61,7 @@ def quote_html(n):
 def tag(t): return f'<div class="tag">{E(t)}</div>'
 
 # ---- page 1: front cover placeholder
-add(f'''<div class="cover front"><img src="{ART}/cover.jpg"><div class="ftitle"><div class="ft1">In My Life</div><div class="ft2">The stories I want you to know</div></div></div>''','cover',folio=False,head=False)
+add(f'''<div class="cover front"><img src="{ART}/cover.jpg"><div class="ftitle"><div class="ft1">In My</div><div class="ft2">Life</div><div class="ft3">Stories I want remembered</div></div><img class="leaf" src="{ART}/cover-leaf.png"></div>''','cover',folio=False,head=False)
 # ---- page 2: dedication (inside front cover, verso)
 add(f'''<div class="ded">{tag("This book is for")}<div class="big"><div class="ln tall"></div></div>
 <div class="lab">Given to you by</div><div class="lines">{lines(1)}</div>
@@ -169,7 +169,7 @@ body{{font-family:"Literata",Georgia,serif;color:{INK};font-size:13pt;line-heigh
 .body{{position:absolute;top:21mm;bottom:23mm}}
 .page.recto .body{{left:23mm;right:18mm}} .page.verso .body{{left:18mm;right:23mm}}
 .rh,.fo{{position:absolute;font-family:"Literata",serif;font-size:11pt;color:{GREY}}}
-.rh{{top:12mm}} .fo{{bottom:12mm}}
+.rh{{top:14.2mm}} .fo{{bottom:13.4mm}} .page[data-kind=letter] .body{{top:22.4mm}}
 .recto .rh,.recto .fo{{right:18mm}} .verso .rh,.verso .fo{{left:18mm}}
 .tag{{font-family:"Literata",serif;font-weight:600;font-size:13pt;color:{TERRA};height:8mm;line-height:8mm}}
 .stack{{display:flex;flex-direction:column;height:100%}}
@@ -204,7 +204,7 @@ h2{{margin:0;font-family:"Young Serif",serif;font-weight:400;font-size:27pt;line
 .how ol{{margin:0;padding-left:7mm;font-size:14pt;line-height:1.5}} .how li{{margin-bottom:6mm}} .how .qrrow{{margin-top:14mm}}
 .about .row{{margin-top:3mm}} .about .tree{{margin-top:8mm;position:relative;width:175mm;height:116.7mm}} .about .tree img,.about .tree svg{{position:absolute;left:0;top:0;width:175mm;height:116.7mm}} .about .other{{margin-top:8mm;font-family:'Young Serif';font-weight:400;font-size:12pt;color:#2A2320}} .about .fl2{{height:8.5mm;border-bottom:0.25pt solid #BFB3A2}}
 .cover{{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6mm;position:absolute;inset:0;padding:0}}
-.cover.front{{display:block}} .cover.front img{{position:absolute;inset:0;width:216mm;height:303mm;object-fit:cover}} .ftitle{{position:absolute;left:34mm;right:20mm;top:26mm;text-align:center}} .ft1{{font-family:'Young Serif',serif;font-weight:400;font-size:50pt;line-height:1.1;color:{INK};letter-spacing:-.01em}} .ft2{{margin-top:6mm;font-family:'Literata',serif;font-style:italic;font-size:16pt;color:{INK}}}\n.btext{{position:absolute;left:46mm;right:22mm;top:30mm;text-align:center;color:#FBF7EF}} .bh{{font-family:'Young Serif',serif;font-weight:400;font-size:26pt;line-height:1.12}} .bp{{margin-top:6mm;font-family:'Literata',serif;font-style:italic;font-size:15pt}} .bqr{{margin-top:9mm;display:flex;flex-direction:column;align-items:center;gap:3mm}} .bq{{width:34mm;height:34mm;background:#FBF7EF;color:#6B5F55;display:flex;align-items:center;justify-content:center;font-size:12pt;font-family:'Literata',serif}} .ba{{font-size:13pt;font-family:'Literata',serif;color:#FBF7EF}}
+.cover.front{{display:block}} .cover.front img{{position:absolute;inset:0;width:216mm;height:303mm;object-fit:cover}} .ftitle{{position:absolute;left:30mm;right:14mm;top:12.5mm;text-align:center;white-space:nowrap;color:{INK}}} .ft1{{font-family:"Literata",serif;font-style:italic;font-size:44pt;line-height:1}} .ft2{{font-family:"Young Serif",serif;font-weight:400;font-size:120pt;line-height:.92;margin-top:3.8mm}} .ft3{{font-family:"Literata",serif;font-style:italic;font-size:19pt;line-height:1.2;margin-top:2mm}} .cover.front img.leaf{{inset:auto;left:77.13mm;top:39.92mm;width:28.75mm;height:27.5mm}}\n.btext{{position:absolute;left:46mm;right:22mm;top:30mm;text-align:center;color:#FBF7EF}} .bh{{font-family:'Young Serif',serif;font-weight:400;font-size:26pt;line-height:1.12}} .bp{{margin-top:6mm;font-family:'Literata',serif;font-style:italic;font-size:15pt}} .bqr{{margin-top:9mm;display:flex;flex-direction:column;align-items:center;gap:3mm}} .bq{{width:34mm;height:34mm;background:#FBF7EF;color:#6B5F55;display:flex;align-items:center;justify-content:center;font-size:12pt;font-family:'Literata',serif}} .ba{{font-size:13pt;font-family:'Literata',serif;color:#FBF7EF}}
 .cover .rings{{position:static}} .cvt{{font-family:"Young Serif",serif;font-weight:400;font-size:30pt}} .cvs{{font-size:14pt;color:{GREY};font-style:italic}}
 .fq{{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 28mm}}
 .fqq{{font-family:"Literata",serif;font-style:italic;font-weight:400;font-size:37pt;line-height:1.3}} .fqs{{margin-top:10mm;font-size:13pt;color:{GREY}}}

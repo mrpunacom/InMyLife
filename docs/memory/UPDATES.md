@@ -1,5 +1,6 @@
 # Updates (newest first, one line each)
 
+- 2026-12-06 (MB6): Vistaprint NZ check done, page numbers and headers moved inside the 1 cm margin; new cover title with leaf and tagline "Stories I want remembered" (D24); website tagline deployed.
 - 2026-12-06 (MB6): question 6.5 online is now "Your children" with three pages per child (D23); deployed.
 - 2026-12-05 (MB6): Steve's proofreading applied to `content/book.json` (ids kept), 6.5 reworded, child page prompts matched; print PDF rebuilt (64pp, no overflow); website deployed.
 - 2026-12-05 (after MB5): "Before you begin" deployed and its migration applied; live pages return 200.

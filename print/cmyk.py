@@ -31,7 +31,9 @@ def conv(ops):
         else: out.append((operands,op))
     return out
 MB=[0,0,216/25.4*72,303/25.4*72]; b=3/25.4*72
-for page in pdf.pages:
+INK=(0x2A,0x23,0x20); INK_K=pal[INK]; INK_COVER=(0.45,0.60,0.65,0.75) # warm rich black: K-only prints grey at title size
+for i,page in enumerate(pdf.pages):
+    pal[INK]=INK_COVER if i==0 else INK_K
     ops=pikepdf.parse_content_stream(page)
     page.Contents=pdf.make_stream(pikepdf.unparse_content_stream(conv(ops)))
     page.MediaBox=Array(MB); page.BleedBox=Array(MB)

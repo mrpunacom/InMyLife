@@ -6,7 +6,7 @@ const title = Young_Serif({ subsets: ['latin'], weight: '400', variable: '--font
 const body = Literata({ subsets: ['latin'], style: ['normal', 'italic'], variable: '--font-body' });
 const hand = Gochi_Hand({ subsets: ['latin'], weight: '400', variable: '--font-hand' });
 
-export const metadata: Metadata = { title: 'In My Life', description: 'The stories I want you to know.' };
+export const metadata: Metadata = { title: 'In My Life', description: 'Stories I want remembered.' };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
