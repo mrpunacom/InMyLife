@@ -1,12 +1,14 @@
 # Current state (rewrite each session)
 
-_Last updated: 2026-12-05 (session 5, MB5: one answer box, watermark, "Before you begin")_
+_Last updated: 2026-12-06 (session 6, MB6: proofreading, children pages)_
 
 **Print book:** 64pp A4, built by `print/gen.py` from `content/book.json`. All 10 chapters, final quotes, Chapter 10 = "To my grandchild". Address is `inmylife.mrpuna.com`: QR codes on chapter openers, address and gift-code line inside the front cover, QR on the back cover. Rebuilt 2026-12-05 with Steve's proofreading: `print/book_cmyk.pdf` (not in git). The sign-in email still uses the old fonts. Before ordering: paper scan test, Vistaprint spec check, unmapped CMYK colours. Plan: Vistaprint sample of 1, then 10 to 12 copies; hardcover from scans later.
 
 **Website:** live at https://inmylife.mrpuna.com (Netlify site `inmylife-app`). Cover art landing page, autumn colours (D16, accent per chapter in `web/lib/theme.ts`), fonts (D17, see `docs/STYLE_GUIDE.md`), chapters, `/1`-`/10` QR redirects, one question per screen, email magic-link sign-in, gift-code redeem, one answer box with spoken words styled (D20), chapter art watermark (D21), device answers carried into the book at sign-in (D19), voice recording with transcription, photo upload with captions. Voice and photos need a redeemed book. Redeem, save, record and transcription worked in Steve's test; real iPad test of the current version still to do. Known: test uploads were saved twice (cause unknown).
 
-**"Before you begin"** (D22): `/book/for`, `/book/how`, `/book/about` deployed 2026-12-05 about 15:10, gift-code dedication migration `20261205010000_gift_dedication.sql` applied. Not yet tried signed in on the live site.
+**"Before you begin"** (D22): `/book/for`, `/book/how`, `/book/about` deployed 2026-12-05 about 15:10, gift-code dedication migration `20261205010000_gift_dedication.sql` applied. Steve's test book has saved dedication, About me and family tree entries.
+
+**Children pages** (D23): `/book/6/6.5` and `/book/child/<n>/<birth|grow|today>`, deployed 2026-12-06. Tested against a stand-in database only; recording and photos on these pages not yet tried.
 
 **Deploys:** by Netlify CLI from this Mac. The site is not linked to GitHub, so a push does not deploy.
 

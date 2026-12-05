@@ -84,3 +84,6 @@ summary{cursor:pointer;color:var(--accent);margin-top:1rem}
 .tree text{text-anchor:middle;font-family:var(--font-body),Georgia,serif}
 .tree .tname{font-size:36px;font-weight:700;fill:var(--ink)}
 .tree .tlabel{font-size:28px;fill:#4A3F36;stroke:var(--paper);stroke-width:5;stroke-linejoin:round;paint-order:stroke}
+
+/* Your children */
+.childrow{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}

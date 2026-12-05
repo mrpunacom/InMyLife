@@ -1,9 +1,10 @@
 'use client';
 import Link from 'next/link';
-import { useState } from 'react';
 import { FamilyTree, fieldId, treeSpots } from '@/components/FamilyTree';
 import { Field } from '@/components/Field';
 import { Front } from '@/components/Front';
+import { MAX_CHILDREN } from '@/lib/book';
+import { highestNamed, useChildBoxes } from '@/lib/useChildBoxes';
 import { useFields } from '@/lib/useFields';
 
 const about: [string, string][] = [['me.name', 'My name'], ['me.born', 'Born'], ['me.grew', 'Where I grew up'], ['me.family', 'My family']];
@@ -17,12 +18,11 @@ const label = (key: string) => treeSpots.find((s) => s[0] === key)![1];
 
 export default function AboutMe() {
   const { values: v, set, ready, note } = useFields();
-  const [added, setAdded] = useState(0);
   const box = (key: string, text: string) => <Field key={key} id={fieldId(key)} label={text} value={v[key] ?? ''} onChange={(x) => set(key, x)} disabled={!ready} />;
 
   // Five children sit on the tree; any more are listed underneath.
-  const highest = Math.max(5, ...Object.keys(v).filter((k) => /^tree\.child\d+$/.test(k) && v[k].trim()).map((k) => Number(k.slice(10))));
-  const children = Array.from({ length: highest + added }, (_, i) => i + 1);
+  const [count, addChild] = useChildBoxes(highestNamed(v), 5);
+  const children = Array.from({ length: count }, (_, i) => i + 1);
   const extras = children.slice(5).map((i) => v[`tree.child${i}`]?.trim()).filter(Boolean);
 
   return (
@@ -44,7 +44,7 @@ export default function AboutMe() {
       <section className="voice">
         <h3>Our children</h3>
         {children.map((i) => box(`tree.child${i}`, `Child ${i}`))}
-        <button className="btn ghost" onClick={() => setAdded((n) => n + 1)} disabled={!ready}>＋ Add another child</button>
+        <button className="btn ghost" onClick={addChild} disabled={!ready || count >= MAX_CHILDREN}>＋ Add another child</button>
       </section>
 
       <Field id="f-me-other" label="Other family I’d like to remember" rows={5} value={v['me.other'] ?? ''} onChange={(x) => set('me.other', x)} disabled={!ready} />

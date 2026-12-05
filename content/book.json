@@ -472,7 +472,21 @@
      "ref": "6.5",
      "type": "People",
      "text": "A dedicated page for each child: the story of their birth (where, when, who was there, and how it felt), who they were as a baby and growing up, and who you see in them today.",
-     "lines": 0
+     "lines": 0,
+     "perChild": [
+      {
+       "id": "birth",
+       "text": "Tell me the story of {name}’s birth: where, when, who was there, and how it felt."
+      },
+      {
+       "id": "grow",
+       "text": "Who was {name} as a baby and growing up?"
+      },
+      {
+       "id": "today",
+       "text": "Who do you see in {name} today?"
+      }
+     ]
     },
     {
      "id": "6.6",

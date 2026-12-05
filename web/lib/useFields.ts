@@ -14,6 +14,7 @@ export function useFields() {
   const dirty = useRef(new Map<string, string>());
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const book = useRef<string | null>(null);
+  const last = useRef<Promise<boolean>>(Promise.resolve(true));
 
   useEffect(() => {
     if (loading) return;
@@ -39,7 +40,7 @@ export function useFields() {
     return () => { alive = false; };
   }, [loading, bookId]);
 
-  const flush = useCallback(async () => {
+  const write = useCallback(async () => {
     if (timer.current) clearTimeout(timer.current);
     if (!dirty.current.size) return true;
     const rows = [...dirty.current];
@@ -57,6 +58,9 @@ export function useFields() {
     setStatus(ok ? (dirty.current.size ? 'saving' : 'saved') : 'failed');
     return ok;
   }, []);
+
+  // One save at a time, so that awaiting flush() also waits for a save already on its way.
+  const flush = useCallback(() => (last.current = last.current.then(write, write)), [write]);
 
   const set = useCallback((key: string, value: string) => {
     setValues((all) => ({ ...all, [key]: value }));
@@ -76,5 +80,5 @@ export function useFields() {
     : status === 'saved' ? (bookId ? 'Saved to your book' : 'Saved on this device')
     : '';
 
-  return { values, set, flush, ready, note, signedIn, bookId };
+  return { values, set, flush, ready, loadFailed, note, signedIn, bookId };
 }

@@ -1,6 +1,6 @@
 'use client';
 import Link from 'next/link';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { typeLabel, type Question } from '@/lib/book';
 import type { Range } from '@/lib/spoken';
 import { supabase } from '@/lib/supabase';
@@ -11,11 +11,11 @@ import { LockedExtras } from './LockedExtras';
 import { Photos } from './Photos';
 import { Recorder } from './Recorder';
 
-type Ref = { n: number; id: string } | undefined;
-const href = (r: Ref, fallback: string) => (r ? `/book/${r.n}/${r.id}` : fallback);
-
 /** One question per screen. Autosaves to the book when signed in, otherwise to this device. */
-export function QuestionScreen(p: { chapterNo: number; chapterTitle: string; question: Question; index: number; total: number; prev: Ref; next: Ref }) {
+export function QuestionScreen(p: {
+  chapterNo: number; chapterTitle: string; question: Pick<Question, 'id' | 'type' | 'text'>; index: number; total: number;
+  prevHref: string; nextHref: string; nextLabel: string; label?: ReactNode; extra?: ReactNode;
+}) {
   const key = `iml:${p.question.id}`;
   const { loading, signedIn, bookId } = useBook();
   const [text, setText] = useState('');
@@ -77,8 +77,9 @@ export function QuestionScreen(p: { chapterNo: number; chapterTitle: string; que
       <div className="card top">
         <div className="eyebrow"><Link href={`/book/${p.chapterNo}`} style={{ textDecoration: 'none' }}>Chapter {p.chapterNo} · {p.chapterTitle}</Link></div>
         <div className="bar"><i style={{ width: `${((p.index + 1) / p.total) * 100}%` }} /></div>
-        <div className="eyebrow" style={{ color: 'var(--grey)' }}>{typeLabel[p.question.type] ?? p.question.type}</div>
+        <div className="eyebrow" style={{ color: 'var(--grey)' }}>{p.label ?? typeLabel[p.question.type] ?? p.question.type}</div>
         <h1 className="qtext">{p.question.text}</h1>
+        {p.extra}
         {ready ? (
           <AnswerBox key={`${key}:${bookId}`} ref={answer} text={text} spoken={spoken} disabled={passed} onChange={(t, s) => { setText(t); setSpoken(s); }} />
         ) : (
@@ -94,8 +95,8 @@ export function QuestionScreen(p: { chapterNo: number; chapterTitle: string; que
         {!loading && !bookId && supabase() && <LockedExtras signedIn={signedIn} />}
         <label className="muted"><input type="checkbox" checked={passed} onChange={(e) => setPassed(e.target.checked)} /> Pass on this one</label>
         <div className="nav">
-          <Link className="btn ghost" href={href(p.prev, `/book/${p.chapterNo}`)}>Back</Link>
-          <Link className="btn" href={href(p.next, '/book')}>{p.next ? 'Next' : 'Finish'}</Link>
+          <Link className="btn ghost" href={p.prevHref}>Back</Link>
+          <Link className="btn" href={p.nextHref}>{p.nextLabel}</Link>
         </div>
       </div>
     </main>
