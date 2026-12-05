@@ -19,3 +19,5 @@
 - **D17 (2026-12-04):** Fonts for web and print are option A "Picture book": Young Serif (titles), Literata (text), Gochi Hand (handwritten insert). Sentence-case labels, no short rule under titles, upright subtitles. Reference: `docs/STYLE_GUIDE.md` and the "In My Life" design system artifact (https://claude.ai/artifact/RsiekpaacHejjd9W3qj882).
 - **D18 (2026-12-04):** Voice and photos share one private `media` bucket (25 MB per file; audio, JPEG, PNG, WebP, HEIC). Original photo files are kept for printing.
 - **D19 (2026-12-04):** Answers typed before sign-in are carried into the book without overwriting; where both have words, the device's are added underneath.
+- **D20 (2026-12-05):** One written-answer box (Tiptap). Words added from a recording are styled with class `spoken` (italic, chapter accent); `answers.body` stays plain text and `answers.spoken` holds the [start, end] ranges.
+- **D21 (2026-12-05):** Question screens carry the chapter art as a large, faint watermark fixed bottom right; it fades while she types. Chapter opening pages keep the art at the top only.

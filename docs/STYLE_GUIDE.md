@@ -20,7 +20,7 @@ All three are free Google Fonts (SIL Open Font License). Never fake a bold Young
 These made earlier versions look machine-made:
 - Spaced-out capitals above headings. Write labels in sentence case, bold, in the accent colour.
 - A short accent rule under titles.
-- Italic subtitles. Italic is for quotes (and the short printed questions).
+- Italic subtitles. Italic is for quotes, words spoken into a recording (class `spoken`, accent colour, website), and the short printed questions.
 - Gradients other than the soft sunset page background, and emoji.
 
 ## Colour (website)
@@ -44,7 +44,7 @@ Cards: `radius-card`, soft brown shadow, 6px accent top edge on chapter pages. B
 Primary: accent fill, white text. Secondary: transparent with a 1px accent border. One primary per screen.
 
 ## Art
-Soft autumn illustrations: one object group per chapter, the porch scenes on covers and the landing page. No photographs as decoration.
+Soft autumn illustrations: one object group per chapter, the porch scenes on covers and the landing page. No photographs as decoration. On question screens the chapter's art is a large, faint watermark fixed to the bottom right, hidden while a text field has focus.
 
 ## Where it lives in the repo
 Website: `web/app/globals.css`, `web/app/layout.tsx`, `web/lib/theme.ts`. Print: `print/gen.py`, `print/fonts/`. Words and questions: `content/book.json`.

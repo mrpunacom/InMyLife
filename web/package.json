@@ -9,6 +9,13 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.45.0",
+    "@tiptap/core": "^3.35.1",
+    "@tiptap/extension-document": "^3.35.1",
+    "@tiptap/extension-paragraph": "^3.35.1",
+    "@tiptap/extension-text": "^3.35.1",
+    "@tiptap/extensions": "^3.35.1",
+    "@tiptap/pm": "^3.35.1",
+    "@tiptap/react": "^3.35.1",
     "next": "^15.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

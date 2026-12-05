@@ -93,7 +93,7 @@ export function Recorder({ bookId, questionId, onUseText }: { bookId: string; qu
           {r.url && <audio controls src={r.url} style={{ width: '100%' }} />}
           {r.transcript && (
             <>
-              <p style={{ margin: '.5rem 0', fontStyle: 'italic' }}>“{r.transcript}”</p>
+              <p style={{ margin: '.5rem 0' }}><span className="spoken">“{r.transcript}”</span></p>
               <button className="btn ghost" onClick={() => onUseText(r.transcript!)}>Add these words to my written answer</button>
             </>
           )}
