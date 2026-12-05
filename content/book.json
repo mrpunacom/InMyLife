@@ -51,14 +51,14 @@
      "id": "1.6",
      "ref": "",
      "type": "People",
-     "text": "What did your first home look, sound and smell like?",
+     "text": "What did your first home look, sound, and smell like?",
      "lines": 5
     },
     {
      "id": "1.7",
      "ref": "1.6",
      "type": "People",
-     "text": "Tell me about your parents: how they met?",
+     "text": "Tell me about your parents: how did they meet?",
      "lines": 5
     },
     {
@@ -148,7 +148,7 @@
      "id": "2.8",
      "ref": "2.6",
      "type": "People",
-     "text": "Who was your first best friend, where did you meet?",
+     "text": "Who was your first best friend, and where did you meet?",
      "lines": 5
     },
     {
@@ -189,7 +189,7 @@
      "id": "3.1",
      "ref": "3.1",
      "type": "Fun",
-     "text": "What music, dances and fashions did you love, and which ones make you cringe now?",
+     "text": "What music, dances, and fashions did you love, and which ones make you cringe now?",
      "lines": 5
     },
     {
@@ -217,7 +217,7 @@
      "id": "3.5",
      "ref": "3.5",
      "type": "People",
-     "text": "Who was your hero or role model then?",
+     "text": "Who was your hero or role model as a teenager?",
      "lines": 4
     },
     {
@@ -245,7 +245,7 @@
      "id": "3.9",
      "ref": "3.9",
      "type": "Deep",
-     "text": "What did you believe in and dream of at sixteen?",
+     "text": "What did you believe in and dream of as a sixteen-year-old?",
      "lines": 21
     },
     {
@@ -389,7 +389,7 @@
      "id": "5.5",
      "ref": "5.5",
      "type": "People",
-     "text": "What was your husband like when you first knew him: how they looked, laughed and dressed?",
+     "text": "What was your husband like when you first met him: how he looked, laughed and dressed?",
      "lines": 7
     },
     {
@@ -471,7 +471,7 @@
      "id": "6.5",
      "ref": "6.5",
      "type": "People",
-     "text": "Per-child page: the day each child was born (where, when, who was there, what you felt), what they were like as a baby and as a child, and what you see in them now.",
+     "text": "A dedicated page for each child: the story of their birth (where, when, who was there, and how it felt), who they were as a baby and growing up, and who you see in them today.",
      "lines": 0
     },
     {
@@ -510,7 +510,7 @@
    "shortTitle": "Family stories",
    "subtitle": "The sayings, recipes and characters that make a family.",
    "openerQuote": {
-    "text": "It is not the honor that you take with you, but the heritage you leave behind.",
+    "text": "It is not the honour that you take with you, but the heritage you leave behind.",
     "source": "Branch Rickey"
    },
    "openerPrompt": "A family saying you grew up with:",
@@ -729,7 +729,7 @@
      "id": "9.7",
      "ref": "9.7",
      "type": "People",
-     "text": "Who would you thank, if you could thank anyone?",
+     "text": "Who would you thank if you could thank anyone?",
      "lines": 7
     },
     {
@@ -750,7 +750,7 @@
      "id": "9.10",
      "ref": "9.10",
      "type": "Deep",
-     "text": "What would you do differently if you could live it again, and what would you keep exactly the same?",
+     "text": "What would you do differently if you could live it again, and what would you keep the same?",
      "lines": 11
     },
     {

@@ -2,7 +2,7 @@ import json, html, os
 HERE=os.path.dirname(os.path.abspath(__file__))
 os.chdir(HERE)
 BOOK=json.load(open('../content/book.json'))
-E = html.escape
+def E(s): return html.escape(s).replace('sixteen-year-old','<span style="white-space:nowrap">sixteen-year-old</span>')
 INK='#2A2320'; TERRA='#A8482A'; GREY='#6B5F55'; LINE='#BFB3A2'; TINT='#F1E7D8'
 LH=8.5  # line pitch mm
 ART='../content/art'
@@ -96,7 +96,7 @@ def pageno(): return len(pages)+1
 for n in range(1,11):
     d=ch[n]; qs=d['q']
     FUN=[(q[2],q[3]) for q in qs if q[1]=='Fun']
-    PPL=[(q[2],q[3]) for q in qs if q[1]=='People' and not q[2].startswith('Per-child')]
+    PPL=[(q[2],q[3]) for q in qs if q[1]=='People' and q[3]>0]  # 0 lines: gets its own pages (6.5)
     DEEP=[(q[2],q[3]) for q in qs if q[1]=='Deep']
     add(opener(n,quote_html(n)),'opener',n,head=False)
     if n==10:
@@ -130,9 +130,9 @@ for n in range(1,11):
         for c in range(5):
             add(f'''<div class="child"><div class="chead"><div class="cl"><div class="lab">Child’s name</div><div class="lines">{lines(1)}</div><div class="lab">Born (date and place)</div><div class="lines">{lines(2)}</div></div><div class="frame" style="width:56mm;height:70mm"><span>Photo</span></div></div>
 <div style="height:2mm"></div>
-<div class="blk"><div class="qi">The day they were born: where you were, who was there, what you felt</div><div class="lines">{lines(6)}</div></div>
-<div class="blk"><div class="qi">What they were like as a baby and as a child</div><div class="lines">{lines(6)}</div></div>
-<div class="blk"><div class="qi">What you see in them now</div><div class="lines">{lines(5)}</div></div></div>''','child',n)
+<div class="blk"><div class="qi">The story of their birth: where, when, who was there, and how it felt</div><div class="lines">{lines(6)}</div></div>
+<div class="blk"><div class="qi">Who they were as a baby and growing up</div><div class="lines">{lines(6)}</div></div>
+<div class="blk"><div class="qi">Who you see in them today</div><div class="lines">{lines(5)}</div></div></div>''','child',n)
         add(f'''<div class="stack">{tag("All of us")}<div class="frame" style="height:185mm"><span>A photo of the whole family</span></div><div class="qi" style="margin-top:6mm">Who is here, and when was it?</div><div class="lines">{lines(5)}</div></div>''','group',n)
     if n in memento_hint:
         add(f'''<div class="stack">{tag("Keep something here")}<div class="frame" style="height:128mm"><span>{E(memento_hint[n][0].upper()+memento_hint[n][1:])}</span></div>

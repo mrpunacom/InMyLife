@@ -1,5 +1,6 @@
 # Updates (newest first, one line each)
 
+- 2026-12-05 (MB6): Steve's proofreading applied to `content/book.json` (ids kept), 6.5 reworded, child page prompts matched; print PDF rebuilt (64pp, no overflow); website deployed.
 - 2026-12-05 (after MB5): "Before you begin" deployed and its migration applied; live pages return 200.
 - 2026-12-05 (MB5 end): handover 05; "Before you begin" committed, not deployed; question bank sent for proofreading.
 - 2026-12-05 (MB5): "Before you begin" pages (dedication, how it works with mic test, About me and family tree); gift codes can carry a dedication.
