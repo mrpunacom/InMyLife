@@ -1,5 +1,7 @@
 # Updates (newest first, one line each)
 
+- 2026-12-05 (MB5 end): handover 05; "Before you begin" committed, not deployed; question bank sent for proofreading.
+- 2026-12-05 (MB5): "Before you begin" pages (dedication, how it works with mic test, About me and family tree); gift codes can carry a dedication.
 - 2026-12-05 (MB5): one answer box with spoken words styled (`answers.spoken`), chapter art watermark on question screens.
 - 2026-12-04 (MB4 end): voice/photo prompt when signed out, photo upload, device answers carried into book, upload limits, two answer-loss fixes; deployed; handover 04.
 - 2026-12-04 (MB4): answer box text now sits on the ruled lines (`web/app/globals.css` textarea top padding); deployed.

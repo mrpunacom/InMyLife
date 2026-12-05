@@ -21,3 +21,4 @@
 - **D19 (2026-12-04):** Answers typed before sign-in are carried into the book without overwriting; where both have words, the device's are added underneath.
 - **D20 (2026-12-05):** One written-answer box (Tiptap). Words added from a recording are styled with class `spoken` (italic, chapter accent); `answers.body` stays plain text and `answers.spoken` holds the [start, end] ranges.
 - **D21 (2026-12-05):** Question screens carry the chapter art as a large, faint watermark fixed bottom right; it fades while she types. Chapter opening pages keep the art at the top only.
+- **D22 (2026-12-05):** Online "Before you begin": `/book/for`, `/book/how`, `/book/about`, saved in `profile_fields`. The dedication page doubles as the welcome step after redeeming (only the name is asked); a gift code can carry a pre-filled dedication (`gift_codes.dedication`). Family tree is the print art, filled from labelled boxes; "Husband" labels match print.

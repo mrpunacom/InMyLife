@@ -1,4 +1,5 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
+import { DEVICE_FIELD } from './deviceKeys';
 
 const running = new Map<string, Promise<void>>();
 
@@ -6,7 +7,7 @@ const running = new Map<string, Promise<void>>();
 export function carryDeviceAnswers(sb: SupabaseClient, bookId: string) {
   let p = running.get(bookId);
   if (!p) {
-    p = carry(sb, bookId).catch(() => {}).finally(() => running.delete(bookId));
+    p = Promise.all([carry(sb, bookId), carryFields(sb, bookId)]).then(() => {}).catch(() => {}).finally(() => running.delete(bookId));
     running.set(bookId, p);
   }
   return p;
@@ -40,5 +41,30 @@ async function carry(sb: SupabaseClient, bookId: string) {
       if (e) continue;
     }
     localStorage.removeItem(f.key);
+  }
+}
+
+const longFields = ['ded.note', 'me.other'];
+
+/** The same for the "Before you begin" boxes. Where a short box differs, the book wins and the device copy is left alone. */
+async function carryFields(sb: SupabaseClient, bookId: string) {
+  const found = Object.keys(localStorage).filter((k) => k.startsWith(DEVICE_FIELD))
+    .map((k) => ({ k, key: k.slice(DEVICE_FIELD.length), value: localStorage.getItem(k) ?? '' }));
+  if (!found.length) return;
+  const { data, error } = await sb.from('profile_fields').select('key,value').eq('book_id', bookId);
+  if (error) return;
+  for (const f of found) {
+    const cur: string = data?.find((r) => r.key === f.key)?.value ?? '';
+    const mine = f.value.trim();
+    let value = f.value;
+    if (cur.trim() && mine && !cur.includes(mine)) {
+      if (!longFields.includes(f.key)) continue;
+      value = `${cur.trimEnd()}\n\n${f.value}`;
+    }
+    if (mine && !(cur.trim() && cur.includes(mine))) {
+      const { error: e } = await sb.from('profile_fields').upsert({ book_id: bookId, key: f.key, value });
+      if (e) continue;
+    }
+    localStorage.removeItem(f.k);
   }
 }

@@ -22,7 +22,7 @@ export default function Welcome() {
     setErr(''); setBusy(true);
     const { error } = await supabase()!.rpc('redeem_gift_code', { p_code: code });
     setBusy(false);
-    if (error) setErr(error.message); else router.replace('/book');
+    if (error) setErr(error.message); else router.replace('/book/for');
   }
 
   if (loading || !signedIn || bookId) return <main className="wrap"><div className="card"><p className="muted">One moment…</p></div></main>;
